@@ -3,6 +3,14 @@
 A tilted, GTA-style mini map for the home screen of an Android car head unit. This repository holds its updates: the launcher
 looks here for a newer map and downloads it by itself.
 
+## The set
+
+| Part | Where |
+| --- | --- |
+| Launcher | [cx9-launcher](https://github.com/noon00n/cx9-launcher), not public yet |
+| Mini map | Here. The launcher gets it by itself. |
+| Startup animation | [Vice City Star.zip](Vice%20City%20Star.zip), for head units that can import one, 1280 x 720 pixels. Keep the original to go back. |
+
 ## What it does
 
 - Follows the head unit's GPS, with streets, buildings, water and parks, also offline once the streets are saved.
@@ -23,9 +31,10 @@ settings stay on the head unit and aren't changed.
 | File | What it is |
 | --- | --- |
 | `latest.properties` | The number of the newest map |
+| `Vice City Star.zip` | The startup animation. The launcher doesn't use it. |
 | `map-N.jar` | Map version N, signed with the launcher's key. The launcher refuses any other signature. |
 
-Version 1 is built into the launcher, so it has no file here. The files hold only the map's program: no streets, places or drives. The
+Version 1 is built into the launcher, so it has no file here. The map's files hold only its program: no streets, places or drives. The
 launcher only downloads from here and never uploads anything.
 
 ## Bug fixes
