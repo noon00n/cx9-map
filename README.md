@@ -30,6 +30,10 @@ launcher only downloads from here and never uploads anything.
 
 ## Bug fixes
 
+### Map 2
+
+- No fixes. The first update that comes from here, to try out updating.
+
 ### Map 1 (built into launcher 1.5.0)
 
 - The pink line no longer picks a turn when another way fits about as well. It used to turn a street too early.
