@@ -75,6 +75,10 @@ own lookup, and directions through Google Maps.
 
 ## Bug fixes
 
+### Launcher 1.6.0
+
+- Taps on the scrolled DEBUG and SETUP pages hit what is under the finger again. They used to hit another row.
+
 ### Launcher 1.5.9
 
 - The build number only shows after a tap on the version, on the DEBUG page.
