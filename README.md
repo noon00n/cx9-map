@@ -1,17 +1,24 @@
-# Mini map
+# LARP Launcher
 
-A tilted, GTA-style mini map for the home screen of an Android car head unit. This repository holds its updates: the launcher
-looks here for a newer map and downloads it by itself.
-
-## The set
+A home screen with an 80s Miami look for Android car head units, with a tilted, GTA-style mini map and a matching boot animation.
+Made for one car and usable in others.
 
 | Part | Where |
 | --- | --- |
-| Launcher | [cx9-launcher](https://github.com/noon00n/cx9-launcher), not public yet |
-| Mini map | Here. The launcher gets it by itself. |
-| Startup animation | [Vice City Star.zip](Vice%20City%20Star.zip), for head units that can import one, 1280 x 720 pixels. Keep the original to go back. |
+| **Launcher** | [Car-Launcher.apk](https://github.com/noon00n/larp-launcher/raw/main/launcher/Car-Launcher.apk) |
+| **Mini map** | Built into the launcher, which gets newer versions from here by itself |
+| **Boot animation** | [Vice City Star.zip](https://github.com/noon00n/larp-launcher/raw/main/boot-animation/Vice%20City%20Star.zip), optional |
 
 ## What it does
+
+**Launcher**
+
+- Starts directions to your saved places, by tapping or by voice typing.
+- Shows and controls whatever music app is playing.
+- Opens your apps from a page that you can rearrange, and from a sidebar with your own names and icons.
+- Plays a short animation when it starts, with your car's name if you give it one.
+
+**Mini map**
 
 - Follows the head unit's GPS, with streets, buildings, water and parks, also offline once the streets are saved.
 - Draws a pink line to the next turn while Google Maps gives directions on the head unit, with the turn, distance and street on a card.
@@ -22,22 +29,55 @@ looks here for a newer map and downloads it by itself.
 Google Maps doesn't share its route, so the map works out the pink line from the saved streets. At unusual junctions the line can be
 wrong or missing. Always follow the road signs and Google Maps itself.
 
+## What you need
+
+- A head unit with Android 8 or later and a wide screen. It was only tried on one head unit, with Android 10 and 1280 x 720 pixels.
+- Google Maps for directions, and an internet connection now and then for streets and updates.
+
+## Install
+
+1. Download [Car-Launcher.apk](https://github.com/noon00n/larp-launcher/raw/main/launcher/Car-Launcher.apk) on the head unit and open it.
+   Android asks you to allow installing from there.
+2. Open **Car Launcher**. The **SETUP** tab opens by itself and lists each step, with a tick when it's done. You can skip any of them.
+3. The switches on the car page are off at first. Leave **Amp and factory clock** off unless you have the same car and cable.
+
+Correcting where taps land and ADB over Wi-Fi are for the head unit that this was made for. Leave both off on any other.
+ADB over Wi-Fi lets others on the same network try to connect to the head unit.
+
+### Boot animation (optional)
+
+This one plays while Android itself starts, before the launcher does. It needs a head unit whose maker offers a way to import boot
+animations, often behind a password. It has 1280 x 720 pixels. Keep the original, so that you can go back. Skip this if your head unit
+has no such app.
+
 ## Updating
 
-The launcher (1.5.0 or later) checks for a new map every six hours, or when you tap **UPDATE** on its MAP page. The new map takes
-over once the car is parked without directions. If it fails, the launcher goes back to the one before it. Saved places, streets and
-settings stay on the head unit and aren't changed.
+- **Launcher:** on the DEBUG page, next to the launcher's version, tap **UPDATE** to look for a newer one, and again to install it.
+  Android asks each time. The launcher also looks every six hours, but only downloads after your tap.
+- **Mini map:** it updates by itself, or when you tap **UPDATE** on the MAP page. The new map takes over once the car is parked without
+  directions. If it fails, the launcher goes back to the one before it.
+
+To stop looking by itself, turn off **Automatic updates** on the DEBUG page.
+
+Places, streets and settings stay on the head unit. The launcher refuses files that aren't signed with its own key.
 
 | File | What it is |
 | --- | --- |
-| `latest.properties` | The number of the newest map |
-| `Vice City Star.zip` | The startup animation. The launcher doesn't use it. |
-| `map-N.jar` | Map version N, signed with the launcher's key. The launcher refuses any other signature. |
+| `launcher/Car-Launcher.apk`, `launcher/latest.properties` | The newest launcher, its number and its checksum |
+| `map-N.jar`, `latest.properties` | Map version N, and the number of the newest one |
+| `boot-animation/` | The boot animation. The launcher doesn't use it. |
 
-Version 1 is built into the launcher, so it has no file here. The map's files hold only its program: no streets, places or drives. The
-launcher only downloads from here and never uploads anything.
+## Privacy
+
+Your places, settings and streets stay on the head unit, and nothing about you or your car is sent to this project. The launcher only
+downloads: updates from here, and streets from OpenFreeMap when you ask for them. Looking up a place's address goes through Android's
+own lookup, and directions through Google Maps.
 
 ## Bug fixes
+
+### Launcher 1.5.8
+
+- The first public version.
 
 ### Map 2
 
@@ -55,14 +95,14 @@ launcher only downloads from here and never uploads anything.
 
 ### Found a bug?
 
-[Open an issue](https://github.com/noon00n/cx9-map/issues) with the map's number from the MAP page and what the line and the card
-showed. Please leave out addresses and anything else that shows where you live.
+[Open an issue](https://github.com/noon00n/larp-launcher/issues) with the launcher's version, the map's number from the MAP page, your head
+unit's Android version and what happened. Please leave out addresses and anything else that shows where you live.
 
 ## Contributors
 
 - [Claude Code](https://claude.com/claude-code)
 
-## Map data
+## Credits
 
 Streets from [OpenFreeMap](https://openfreemap.org), © [OpenMapTiles](https://www.openmaptiles.org/), data from
-[OpenStreetMap](https://www.openstreetmap.org/copyright). This project isn't connected to Google or to the makers of GTA.
+[OpenStreetMap](https://www.openstreetmap.org/copyright). This project isn't connected to Google, any car maker or the makers of GTA.
