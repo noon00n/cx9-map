@@ -16,7 +16,7 @@ wrong or missing. Always follow the road signs and Google Maps itself.
 
 ## Updating
 
-The launcher (1.4.11 or later) checks for a new map every six hours, or when you tap **UPDATE** on its MAP page. The new map takes
+The launcher (1.5.0 or later) checks for a new map every six hours, or when you tap **UPDATE** on its MAP page. The new map takes
 over once the car is parked without directions. If it fails, the launcher goes back to the one before it. Saved places, streets and
 settings stay on the head unit and aren't changed.
 
@@ -30,7 +30,7 @@ launcher only downloads from here and never uploads anything.
 
 ## Bug fixes
 
-### Map 1 (built into launcher 1.4.11)
+### Map 1 (built into launcher 1.5.0)
 
 - The pink line no longer picks a turn when another way fits about as well. It used to turn a street too early.
 - The card names the street that the line turns onto, instead of one further on.
