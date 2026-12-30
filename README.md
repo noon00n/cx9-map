@@ -75,6 +75,10 @@ own lookup, and directions through Google Maps.
 
 ## Bug fixes
 
+### Launcher 1.5.9
+
+- The build number only shows after a tap on the version, on the DEBUG page.
+
 ### Launcher 1.5.8
 
 - The first public version.
